@@ -1,4 +1,0 @@
-Processing: /Volumes/SED8TB/Photo Lib/Aperture_extractor/swiftui_aperture_extractor/Aperture-Extractor-1.0.dmg
-CloudKit query for Aperture-Extractor-1.0.dmg (2/28ab959cce5572d14bd069796b91ba8a9510a617) failed due to "Record not found".
-Could not find base64 encoded ticket in response for 2/28ab959cce5572d14bd069796b91ba8a9510a617
-The staple and validate action failed! Error 65.
